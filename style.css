@@ -76,7 +76,7 @@ h1 {
 /* ------------ */
 /* Main Content */
 /* ------------ */
-main {
+.main-content {
   display: flex;
   gap: 20px;
 }
@@ -166,4 +166,10 @@ form button {
 .movie-list li:hover {
   transform: translateX(8px);
   color: #ffffff;
+}
+
+@media screen and (max-width: 768px) {
+  .main-content {
+    display: block !important;
+  }
 }
